@@ -1,5 +1,5 @@
 packages:
-  - floorp
+  - floorp-bin
   - lazygit
   - go
   - npm
@@ -26,6 +26,10 @@ packages:
   - neovim
   - paru
   - kdeconnect
+  - localsend
+  - qbittorrent
+  - proton-vpn-gtk-app
+  - discord
   # Fonts used by kitty and noctalia
   - ttf-meslo-nerd
 
@@ -53,6 +57,7 @@ aur_packages:
   - zsh-you-should-use
   - zapzap
   - spicetify-cli
+  - millennium
 
 niri_packages:
   - kanshi
@@ -62,6 +67,8 @@ niri_packages:
   - nautilus
   - capitaine-cursors
   - rust
+  - niri
+  - noctalia
 
 niri_aur_packages:
   - qt6ct-kde
